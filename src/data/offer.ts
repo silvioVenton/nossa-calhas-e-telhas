@@ -8,7 +8,7 @@ export const offer = {
   description:
     "Condição especial para sua obra. Consulte medidas, espessuras e disponibilidade.",
 
-  price: "R$35,50",
+  price: "R$38,00",
 
   unit: "Metro",
 
